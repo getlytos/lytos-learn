@@ -7,5 +7,8 @@
     "start": "node src/server.js",
     "test": "node --test src/*.test.js"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "lytos-cli": "^1.4.0"
+  }
 }
