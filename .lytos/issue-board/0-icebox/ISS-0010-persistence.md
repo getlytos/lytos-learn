@@ -19,7 +19,7 @@ Replace the in-memory array with a `todos.json` file. Todos survive server resta
 
 ## Definition of done
 
-- [ ] Todos saved to `data/todos.json`
-- [ ] Server reads from file on startup
-- [ ] Creates file if it doesn't exist
-- [ ] Tests pass with file-based store
+- [ ] Todos saved to `data/todos.json` — verify: auto
+- [ ] Server reads from file on startup — verify: auto
+- [ ] Creates file if it doesn't exist — verify: auto
+- [ ] Tests pass with file-based store — verify: auto

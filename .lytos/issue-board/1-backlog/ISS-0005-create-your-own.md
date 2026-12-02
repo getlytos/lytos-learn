@@ -29,7 +29,7 @@ The AI should create the issue with frontmatter, a checklist, and a definition o
 
 ## Definition of done
 
-- [ ] You described a feature idea to your AI
-- [ ] The AI created a properly formatted issue
-- [ ] You reviewed and refined it
-- [ ] You started it with `lyt start` and completed it
+- [ ] You described a feature idea to your AI — verify: auto
+- [ ] The AI created a properly formatted issue — verify: auto
+- [ ] You reviewed and refined it — verify: auto
+- [ ] You started it with `lyt start` and completed it — verify: auto

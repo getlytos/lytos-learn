@@ -19,7 +19,7 @@ Add an endpoint that deletes a todo by ID. `DELETE /todos/1` should remove the t
 
 ## Definition of done
 
-- [ ] DELETE /todos/:id removes the todo
-- [ ] Returns 404 if the todo doesn't exist
-- [ ] Returns 204 (no content) on success
-- [ ] Tests pass
+- [ ] DELETE /todos/:id removes the todo — verify: auto
+- [ ] Returns 404 if the todo doesn't exist — verify: auto
+- [ ] Returns 204 (no content) on success — verify: auto
+- [ ] Tests pass — verify: auto

@@ -19,7 +19,7 @@ Add an endpoint to update a todo's title. `PUT /todos/1` with `{ "title": "New t
 
 ## Definition of done
 
-- [x] PUT /todos/:id updates the title
-- [x] Returns 404 if the todo doesn't exist
-- [ ] Returns 400 if title is missing
-- [ ] Tests pass
+- [x] PUT /todos/:id updates the title — verify: auto
+- [x] Returns 404 if the todo doesn't exist — verify: auto
+- [ ] Returns 400 if title is missing — verify: auto
+- [ ] Tests pass — verify: auto
