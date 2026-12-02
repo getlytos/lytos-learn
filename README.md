@@ -22,7 +22,7 @@ By the end, you'll know how to:
 
 ## Prerequisites
 
-- **Node.js 20+** installed
+- **Node.js 22+** installed
 - **An AI tool** — Claude Code, Cursor, Codex, or any LLM
 - **5 minutes** — that's all it takes
 

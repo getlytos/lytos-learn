@@ -22,7 +22,7 @@ Ceci est un petit projet d'API todo pré-configuré avec Lytos. Des issues sont 
 
 ## Prérequis
 
-- **Node.js 20+** installé
+- **Node.js 22+** installé
 - **Un outil IA** — Claude Code, Cursor, Codex, ou n'importe quel LLM
 - **5 minutes** — c'est tout ce qu'il faut
 

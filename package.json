@@ -10,5 +10,8 @@
   "license": "MIT",
   "devDependencies": {
     "lytos-cli": "^1.4.0"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
