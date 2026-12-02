@@ -6,6 +6,8 @@
  */
 
 import { createServer } from "http";
+import { fileURLToPath } from "url";
+import { resolve } from "path";
 
 const PORT = process.env.PORT || 3000;
 
@@ -63,8 +65,18 @@ async function handler(req, res) {
 }
 
 const server = createServer(handler);
-server.listen(PORT, () => {
-  console.log(`Todo API running on http://localhost:${PORT}`);
-});
 
-export { handler, todos };
+// Listen only when this file is the program being run (`npm start`), not when a test imports it.
+// Before, the import alone opened a port: `npm test` passed its tests and then never exited,
+// because the open server kept the process alive.
+const isEntryPoint =
+  process.argv[1] !== undefined &&
+  fileURLToPath(import.meta.url) === resolve(process.argv[1]);
+
+if (isEntryPoint) {
+  server.listen(PORT, () => {
+    console.log(`Todo API running on http://localhost:${PORT}`);
+  });
+}
+
+export { handler, server, todos };

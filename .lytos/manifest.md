@@ -46,7 +46,7 @@ By the end of the tutorial, you will have:
 | Component | Technology |
 |-----------|------------|
 | Language | JavaScript (ES modules) |
-| Runtime | Node.js 20+ |
+| Runtime | Node.js 22+ |
 | Tests | Node.js built-in test runner |
 | Dependencies | None |
 
