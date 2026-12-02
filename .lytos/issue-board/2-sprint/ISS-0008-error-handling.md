@@ -19,7 +19,7 @@ All errors should follow the same format: `{ "error": "message", "status": 400 }
 
 ## Definition of done
 
-- [ ] Error response helper function created
-- [ ] All endpoints use the helper
-- [ ] 400, 404, and 500 errors are consistent
-- [ ] Tests updated
+- [ ] Error response helper function created — verify: auto
+- [ ] All endpoints use the helper — verify: auto
+- [ ] 400, 404, and 500 errors are consistent — verify: auto
+- [ ] Tests updated — verify: auto

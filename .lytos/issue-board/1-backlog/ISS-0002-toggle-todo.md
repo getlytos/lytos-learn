@@ -19,7 +19,7 @@ Add an endpoint that toggles the `done` field of a todo. `PATCH /todos/1` should
 
 ## Definition of done
 
-- [ ] PATCH /todos/:id toggles the `done` field
-- [ ] Returns 404 if the todo doesn't exist
-- [ ] Returns the updated todo as JSON
-- [ ] Tests pass
+- [ ] PATCH /todos/:id toggles the `done` field — verify: auto
+- [ ] Returns 404 if the todo doesn't exist — verify: auto
+- [ ] Returns the updated todo as JSON — verify: auto
+- [ ] Tests pass — verify: auto

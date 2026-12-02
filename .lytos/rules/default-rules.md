@@ -26,3 +26,17 @@
 |------|--------|
 | Branch per issue | `type/ISS-XXXX-slug` |
 | No push to main | Everything through a branch |
+
+## The CLI Is the Interface
+
+Every issue transition goes through the CLI, never through a hand edit. Editing a `status:` field or moving a fiche with `git mv` skips the command that keeps the file, the branch and the board in step, and the board ends up wrong.
+
+| Command | When to use it |
+|---------|----------------|
+| `npx lyt show [ISS-XXXX]` | Read the real state of the board, or of one issue |
+| `npx lyt start ISS-XXXX` | Begin work: moves the issue, creates the branch, regenerates the board |
+| `npx lyt move ISS-XXXX <stage>` | Any other transition, for example to `4-review` |
+| `npx lyt close ISS-XXXX` | Move a validated issue to `5-done` |
+| `npx lyt lint` | Check the `.lytos/` structure |
+
+If a transition has no command, tell the human instead of editing the files.

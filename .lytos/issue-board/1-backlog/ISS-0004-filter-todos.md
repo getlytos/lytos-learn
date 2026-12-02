@@ -19,7 +19,7 @@ Add query parameter support to GET /todos. `GET /todos?done=true` returns only c
 
 ## Definition of done
 
-- [ ] GET /todos?done=true returns only completed todos
-- [ ] GET /todos?done=false returns only pending todos
-- [ ] GET /todos (no param) still returns all todos
-- [ ] Tests pass
+- [ ] GET /todos?done=true returns only completed todos — verify: auto
+- [ ] GET /todos?done=false returns only pending todos — verify: auto
+- [ ] GET /todos (no param) still returns all todos — verify: auto
+- [ ] Tests pass — verify: auto

@@ -139,7 +139,9 @@ lyt lint
 lyt doctor
 ```
 
-`lyt lint` valide la structure `.lytos/`. `lyt doctor` va plus loin — vérifie les liens cassés, la memory obsolète, les skills manquants, et donne un score de santé.
+`lyt lint` valide la structure `.lytos/` et ne doit signaler aucune erreur. `lyt doctor` va plus loin — vérifie les liens cassés, la memory obsolète, les skills manquants, et donne un score de santé.
+
+Sur un clone neuf, `lyt doctor` avertit que le réglage git `merge.lytos-issue.driver` est absent : les réglages git ne font pas partie d'un clone. Ce pilote fusionne automatiquement les fichiers d'issue quand deux branches modifient le même. Pour faire disparaître l'avertissement, lancez la commande que `lyt doctor` affiche.
 
 ---
 
@@ -179,10 +181,12 @@ lytos-learn/
 │   └── server.test.js     # Tests
 ├── .lytos/
 │   ├── manifest.md        # Constitution du projet
+│   ├── LYTOS.md           # La méthode elle-même
 │   ├── memory/            # Savoir accumulé
 │   ├── rules/             # Critères de qualité
+│   ├── skills/            # Comment faire chaque type de tâche
 │   └── issue-board/       # Kanban board avec des vraies issues
-│       ├── BOARD.md
+│       ├── BOARD.md       # Généré par `lyt board`, non versionné
 │       ├── 0-icebox/      # Idées pour plus tard
 │       ├── 1-backlog/     # Prêtes à démarrer
 │       ├── 2-sprint/      # Committées pour ce sprint

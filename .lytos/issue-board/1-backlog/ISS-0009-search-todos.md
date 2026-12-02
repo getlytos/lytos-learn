@@ -19,7 +19,7 @@ Add a `q` query parameter to search todos by title. `GET /todos?q=lytos` returns
 
 ## Definition of done
 
-- [ ] GET /todos?q=keyword filters by title (case-insensitive)
-- [ ] Works combined with ?done filter
-- [ ] Returns empty array if no match
-- [ ] Tests pass
+- [ ] GET /todos?q=keyword filters by title (case-insensitive) — verify: auto
+- [ ] Works combined with ?done filter — verify: auto
+- [ ] Returns empty array if no match — verify: auto
+- [ ] Tests pass — verify: auto

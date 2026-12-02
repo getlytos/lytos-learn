@@ -20,8 +20,8 @@ Validate input on POST and PUT endpoints. Reject empty titles and titles longer 
 
 ## Definition of done
 
-- [x] POST /todos rejects empty title with 400
-- [x] POST /todos rejects title > 200 chars with 400
-- [x] PUT /todos/:id applies same validation
-- [x] Error messages are clear
-- [x] Tests pass
+- [x] POST /todos rejects empty title with 400 — verify: auto
+- [x] POST /todos rejects title > 200 chars with 400 — verify: auto
+- [x] PUT /todos/:id applies same validation — verify: auto
+- [x] Error messages are clear — verify: auto
+- [x] Tests pass — verify: auto
